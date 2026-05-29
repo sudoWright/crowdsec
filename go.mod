@@ -19,7 +19,7 @@ require (
 	github.com/beevik/etree v1.3.0
 	github.com/blackfireio/osinfo v1.0.5
 	github.com/bluele/gcache v0.0.2
-	github.com/buger/jsonparser v1.1.1
+	github.com/buger/jsonparser v1.1.2
 	github.com/c-robinson/iplib v1.0.8
 	github.com/cespare/xxhash/v2 v2.2.0
 	github.com/corazawaf/libinjection-go v0.1.2
